@@ -35,3 +35,14 @@ Les remarques portent sur le travail, pas sur la personne.
 3. Ouvrir les fichiers signalés, choisir le bon contenu et retirer les marqueurs `<<<<<<<`, `=======`, `>>>>>>>`.
 4. En cas de doute, échanger avec l'auteur de l'autre modification.
 5. Vérifier, puis `git add` et `git commit`. Ne jamais forcer un push sur `main`.
+
+## 5. Definition of Done
+
+Un changement est terminé lorsque :
+
+- [ ] le besoin demandé est couvert ;
+- [ ] le résultat a été vérifié ;
+- [ ] la documentation est à jour ;
+- [ ] la Pull Request est relue et approuvée ;
+- [ ] la branche est fusionnée dans `main` et `main` est publiée ;
+- [ ] un clone neuf contient les fichiers et l'historique attendus.
